@@ -4,7 +4,7 @@
 
 ---
 
-- 🌱 J'apprends actuellement **Node.js** et **Java**
+- 🌱 J'apprends actuellement **Node.js** 
 - 🚀 Tous mes projets sont disponibles sur GitHub
 - 📬 Contact : **Discord : louis_off2026**
 - 🌍 Site web : https://louisoff.craftpick.fr
